@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "EMS",
+    "slug": "ems",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "ems",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "notification": {
+      "vapidPublicKey": "BEWVQgeXHdhy2Kls1A4dvOQIt2dWr1EsSC1VtoR2KdVOZPm5mzB8uG0TgqYY2lmjEpah9KssFe7h_8COdbmEKGs"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
